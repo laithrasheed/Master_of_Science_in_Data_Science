@@ -269,7 +269,7 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 |:------------:|:--------------:|:-------------:|
 | [Presenting a MEMO to Cybersecurity Public](https://youtu.be/ikZQ21sH4qE)       |     MP4      |        Recorded presentation to the cybersecurity public about hacking sensitive data in WHO     |
 | [Cybersecurity MEMO](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Vital%20Skills%20for%20Data%20Science/Cybersecurity%20for%20Data%20Science/Cybersecurity%20MEMO.pdf) | PDF | The file shows a written MEMO by me that is directed to the Cybersecurity public |
-| [Presentation of 5 Question I would ask to a cybersecurity practitioner](https://youtu.be/IBS8otIF6M8) | MP4 | Recorded Presenation about 5 questions I would ask for a cybersecurity practitioner |
+| [Presentation of 5 Question I would ask to a cybersecurity practitioner](https://youtu.be/IBS8otIF6M8) | MP4 | Recorded Presentation about 5 questions I would ask for a cybersecurity practitioner |
 
 
 <br>
@@ -379,12 +379,12 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 
 - I have completed a peer reviewed final project worth 33% of your grade.
 - The final project is about applying a Supervised ML Algorithm to a real dataset. I have selected the [Cement Manufacturing Dataset](https://www.kaggle.com/datasets/vinayakshanawad/cement-manufacturing-concrete-dataset?datasetId=1459683) that is hosted on Kaggle, where the goal is to predict the compressive strenght of a concrete mixture based on the provided features of the dataset.
-- In the below table you can find the Recorded Presenation, Jupyter Notebook, and Slides as a PDF file. 
+- In the below table you can find the Recorded Presentation, Jupyter Notebook, and Slides as a PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
 | [Concrete Compressive Strength Prediction - Recorded Presentation](https://youtu.be/uYMXUWMUHZ0)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
-| [Concrete Compressive Strength Prediction - Presentations Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning/DTSA_5509_Supervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recorded    |
+| [Concrete Compressive Strength Prediction - Presentation Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning/DTSA_5509_Supervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recorded    |
 | [Concrete Compressive Strength Prediction - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning/DTSA_5509_Supervised_Learning_Final_Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows EDA and ML process in Python for the Cement Manufacturing Dataset   | 
 
 
@@ -393,13 +393,13 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(2) Unsupervised Algorithms in Machine Learning](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning)
 
 - I have completed a peer reviewed final project worth 30% of my grade.
-- The final project is about applying an Unsupervised ML Algorithm to a real dataset. I have selected the [Mall Customer Segmentation Dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python?datasetId=42674) that is hosted on Kaggle, where the goal is to get insights about the Mall's customers. Thus, I selected Clustering technique using K-means Algorithm. Insights and Findings are presented in the Recorded Presentaion alongside with the Jupyter Notebook of the project in the Cluster Analysis section.
--  In the below table you can find the Recorded Presenation, Jupyter Notebook, and Slides as a PDF file. 
+- The final project is about applying an Unsupervised ML Algorithm to a real dataset. I have selected the [Mall Customer Segmentation Dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python?datasetId=42674) that is hosted on Kaggle, where the goal is to get insights about the Mall's customers. Thus, I selected Clustering technique using K-means Algorithm. Insights and Findings are presented in the Recorded Presentation alongside with the Jupyter Notebook of the project in the Cluster Analysis section.
+-  In the below table you can find the Recorded Presentation, Jupyter Notebook, and Slides as a PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
 | [Mall Customers Clustering Using K-means - Recorded Presentation](https://youtu.be/vVbfagrUa5E)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
-| [[Mall Customers Clustering Using K-means - Presentations Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA_5510_Unsupervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
+| [Mall Customers Clustering Using K-means - Presentation Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA_5510_Unsupervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
 | [Mall Customers Clustering Using K-means  - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA%205510%20Unsupervised%20Algorithms%20in%20Machine%20Learning%20Final%20Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows Indights and Findings using K-means Clustering Analysis for the Mall Customers Dataset    | 
 
 
