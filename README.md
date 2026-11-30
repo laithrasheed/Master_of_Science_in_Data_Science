@@ -227,8 +227,8 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(1) Data Science as a Field](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Vital%20Skills%20for%20Data%20Science/Data%20Science%20as%20a%20Field)
 
 - I have completed a peer reviewed project worth 20% of my grade.
-- The final exam is about an introduction to the Data Science in general. At that level I do not have the full skills to implelemnt a full Data Science project. Such that this project is for preparing me for coming projects in the MSDS degree and be familier on using R especially in RStudio.
-- The final exam is about applying step by step the covered proceduere of how to implement a reproducable project using COVID-19 dataset. In addition to that, I was required to apply what I have learned on other dataset which it was NYPD Shooting Incidents Dataset
+- The final exam is about an introduction to the Data Science in general. At that level I do not have the full skills to implement a full Data Science project. Such that this project is for preparing me for coming projects in the MSDS degree and be familiar on using R especially in RStudio.
+- The final exam is about applying step by step the covered procedure of how to implement a reproducible project using COVID-19 dataset. In addition to that, I was required to apply what I have learned on other dataset which it was NYPD Shooting Incidents Dataset
 
 - In the below table you can find the files of both projects NYPD and COVID-19. 
 
@@ -242,7 +242,7 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(2) Fundamentals of Data Visualization](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Vital%20Skills%20for%20Data%20Science/Fundamentals%20of%20Data%20Visualization)
 
 - I have completed a peer reviewed project worth 40% of my grade.
-- The project is inteneded to reflect fundamental skill I learned during the course, I used **Tableau-Public** to visualize my **EDA** results using the **World Happiness Score 2016 Dataset**. The main reason I chose Tableau over **Alter library in python** is that I can present my story more effectively using Tableau 
+- The project is intended to reflect fundamental skill I learned during the course, I used **Tableau-Public** to visualize my **EDA** results using the **World Happiness Score 2016 Dataset**. The main reason I chose Tableau over **Alter library in python** is that I can present my story more effectively using Tableau 
 - In the below table you can find the PDF file . 
 
 | Document | Type | Description |
@@ -261,8 +261,8 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(4) Cybersecurity for Data Science](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Vital%20Skills%20for%20Data%20Science/Cybersecurity%20for%20Data%20Science)
 
 - I have completed a peer reviewed project worth 28% of my grade.
-- The Final project is consisted of two separate parts. The first part is about presenting a **MEMO**  to the cybersecurity public, describing technically how the attakers approached to their target and accessed sensitive data.
-- The second part of the project is about asking 5 questions I would to ask and discuss with a real cybersecurity practitioner. Note that the project was intended to have a real discussion and answers from the proposed cybersecurity practitioner, but I could not conduct a real conversation and I clarified that to my peers, as I could not find a cybersecurity practitioner in MeetUP in my country. 
+- The Final project is consisted of two separate parts. The first part is about presenting a **MEMO**  to the cybersecurity public, describing technically how the attackers approached to their target and accessed sensitive data.
+- The second part of the project is about asking 5 questions I would to ask and discuss with a real cybersecurity practitioner. Note that the project was intended to have a real discussion and answers from the proposed cybersecurity practitioner, but I could not conduct a real conversation and I clarified that to my peers, as I could not find a cybersecurity practitioner in Meetup in my country. 
 - Below table shows documents and presentations for both parts of the final exam.
 
 | Document | Type | Description |
@@ -317,7 +317,7 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 
 - I have completed a peer reviewed project worth 20% of my grade.
 - The project is about designing a Relational Model from scratch. I selected the **Amman Bus Rapid Transit** as a case study.  
-- In the below table you can find the recorded presenation and the relational model PDF file. 
+- In the below table you can find the recorded presentation and the relational model PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
@@ -330,12 +330,12 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(2) The Structured Query Language (SQL)](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Computer%20Science%20Core%20Courses/Databases%20for%20Data%20Scientists/The%20Structured%20Query%20Language%20(SQL))
 
 - I have completed a peer reviewed  project worth 50% of my grade.
-- The project is about creating 3 Analytical Questions from my own about the Northwinds Relational Database Model that using PostgresSQL. 
+- The project is about creating 3 Analytical Questions from my own about the Northwind Relational Database Model that using PostgreSQL. 
 - In the below table you can find the PDF file that shows these 3 SQL Queries associated with their Questions. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [SQL Queries - Northwinds RDBM](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Databases%20for%20Data%20Scientists/The%20Structured%20Query%20Language%20(SQL)/SQL%20Final%20Project.pdf)       |     PDF      |       The PDF file shows 3 Analytical Questions I have created from my own where I need to reflect what I have learned during the course    |
+| [SQL Queries - Northwind RDBM](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Databases%20for%20Data%20Scientists/The%20Structured%20Query%20Language%20(SQL)/SQL%20Final%20Project.pdf)       |     PDF      |       The PDF file shows 3 Analytical Questions I have created from my own where I need to reflect what I have learned during the course    |
 
 
 <br>
@@ -347,13 +347,13 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(1) Data Mining Pipeline](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Pipeline)
 
 - The first course introduces the key steps of data understanding, data preprocessing, data warehouse, data modeling and interpretation/evaluation.
-- Quizes, Programming, and Peer Reviewed Assignments were being the assessment criteria in addition to a multiple choice final exam. 
+- Quizzes, Programming, and Peer Reviewed Assignments were being the assessment criteria in addition to a multiple choice final exam. 
 
 
 #### [(2) Data Mining Methods](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Methods)
 
 - The second course covers core techniques for frequent pattern analysis, classification, clustering, and outlier detection
-- Quizes, Programming, and Peer Reviewed Assignments were being the assessment criteria in addition to a multiple choice final exam.  
+- Quizzes, Programming, and Peer Reviewed Assignments were being the assessment criteria in addition to a multiple choice final exam.  
 
 #### [(3) Data Mining Project](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Project)
 
@@ -366,7 +366,7 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 |:------------:|:--------------:|:-------------:|
 | [Project Presentation](https://coursera-assessments.s3.amazonaws.com/assessments/1714473774601/22f93839-7c90-47aa-86a4-b6ae83264c6f/Deep%20Learning%20on%20Traffic%20Prediction%20-%20%20Presentation.mp4)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
 | [Project Presentation Slides](https://github.com/laithrasheed/MSDS_Program_Private/blob/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Project/Deep%20Learning%20on%20Traffic%20Prediction%20-%20Final%20Slides.pdf)       |     PDF      |      The slides of the recorded presentation    |
-| [Project Report](https://github.com/laithrasheed/MSDS_Program_Private/blob/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Project/Deep%20Learning%20on%20Traffic%20Prediction%20-%20Final%20Report.pdf)       |     PDF      |       The report is an ACM formatted papaer aimed to present more scientific details about the project   |
+| [Project Report](https://github.com/laithrasheed/MSDS_Program_Private/blob/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Project/Deep%20Learning%20on%20Traffic%20Prediction%20-%20Final%20Report.pdf)       |     PDF      |       The report is an ACM formatted paper aimed to present more scientific details about the project   |
 | [Jupyter Notebook - Python](https://github.com/laithrasheed/MSDS_Program_Private/blob/main/Computer%20Science%20Core%20Courses/Data%20Mining%20Foundations%20and%20Practice/Data%20Mining%20Project/Deep%20Learning%20on%20Traffic%20PRediction%20-%20CNN%20.ipynb)       |     ipynb      |       The notebook presents the implementation of GRU and CNN Algorithms to the Transportation Engineering Dataset in Python  |
 
 <br>
@@ -378,7 +378,7 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 #### [(1) Introduction to Machine Learning - Supervised Learning](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning#reference-1)
 
 - I have completed a peer reviewed final project worth 33% of your grade.
-- The final project is about applying a Supervised ML Algorithm to a real dataset. I have selected the [Cement Manufacturing Dataset](https://www.kaggle.com/datasets/vinayakshanawad/cement-manufacturing-concrete-dataset?datasetId=1459683) that is hosted on Kaggle, where the goal is to predict the compressive strenght of a concrete mixture based on the provided features of the dataset.
+- The final project is about applying a Supervised ML Algorithm to a real dataset. I have selected the [Cement Manufacturing Dataset](https://www.kaggle.com/datasets/vinayakshanawad/cement-manufacturing-concrete-dataset?datasetId=1459683) that is hosted on Kaggle, where the goal is to predict the compressive strength of a concrete mixture based on the provided features of the dataset.
 - In the below table you can find the Recorded Presentation, Jupyter Notebook, and Slides as a PDF file. 
 
 | Document | Type | Description |
@@ -400,7 +400,7 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 |:------------:|:--------------:|:-------------:|
 | [Mall Customers Clustering Using K-means - Recorded Presentation](https://youtu.be/vVbfagrUa5E)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
 | [Mall Customers Clustering Using K-means - Presentation Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA_5510_Unsupervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
-| [Mall Customers Clustering Using K-means  - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA%205510%20Unsupervised%20Algorithms%20in%20Machine%20Learning%20Final%20Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows Indights and Findings using K-means Clustering Analysis for the Mall Customers Dataset    | 
+| [Mall Customers Clustering Using K-means  - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA%205510%20Unsupervised%20Algorithms%20in%20Machine%20Learning%20Final%20Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows Insights and Findings using K-means Clustering Analysis for the Mall Customers Dataset    | 
 
 
 <br>
@@ -411,8 +411,8 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Cancer Detection using CNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/cancer-detection-cnn.ipynb)       |     ipynb      |        The project is about applying Convolutional Neural Networks (CNN) to a real dataset. I found an interesting dataset on Kaggle wcih is [Histopathologic Cancer Detection](https://www.kaggle.com/competitions/histopathologic-cancer-detection)    |
-| [Natural Language Processing using RNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/nlp-with-disaster-tweets.ipynb)       |     ipynb      |        The project is about applying Recurrent Neural Networks (RNN) to a real dataset. I found an interesting dataset on Kaggle wcih is [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/overview)    |
+| [Cancer Detection using CNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/cancer-detection-cnn.ipynb)       |     ipynb      |        The project is about applying Convolutional Neural Networks (CNN) to a real dataset. I found an interesting dataset on Kaggle which is [Histopathologic Cancer Detection](https://www.kaggle.com/competitions/histopathologic-cancer-detection)    |
+| [Natural Language Processing using RNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/nlp-with-disaster-tweets.ipynb)       |     ipynb      |        The project is about applying Recurrent Neural Networks (RNN) to a real dataset. I found an interesting dataset on Kaggle which is [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/overview)    |
 | [Computer Vision using GANs](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA_5511_Module_5_GANs_Mini_Project.ipynb)       |     ipynb      |        The project is about applying Generative Adversarial Networks (GANs) to a real dataset. I found an interesting dataset on Kaggle which is [I’m Something of a Painter Myself](https://www.kaggle.com/competitions/gan-getting-started). Such that, I have trained a GANs model that transform true image into a style of oil painting     |
 
 <br>
@@ -425,14 +425,14 @@ The table below outlines the curriculum of the MSDS degree, providing a comprehe
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Vehicle Type Recognition Using Different Deep Learning Models](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA-5511-Final-Project.ipynb)       |     ipynb      |       The goal is to train a model that classify the vehicles to the correct classification. I have trained six different Deep Learning appraoches and conducted a comparision between them based on the evaluation metrics for a Classification task. I have used Algorithms like CNN, and other Pre-trained Models like MobileNetV2     | 
+| [Vehicle Type Recognition Using Different Deep Learning Models](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA-5511-Final-Project.ipynb)       |     ipynb      |       The goal is to train a model that classify the vehicles to the correct classification. I have trained six different Deep Learning approaches and conducted a comparison between them based on the evaluation metrics for a Classification task. I have used Algorithms like CNN, and other Pre-trained Models like MobileNetV2     | 
 
 
 <br>
 
 ## Elective Courses
 
-**Elective Courses consist of three specializations. Which are: Data Science Methods for Quality Improvements, Statistical Learning for Data Scienc, and Project Management**
+**Elective Courses consist of three specializations. Which are: Data Science Methods for Quality Improvements, Statistical Learning for Data Science, and Project Management**
 
 
 ### [Data Science Methods for Quality Improvements](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Elective%20Courses/Data%20Science%20Methods%20for%20Quality%20Improvements)
@@ -482,13 +482,13 @@ I have completed a multiple choice exam worth 25% of my grade.
 
 #### [(1) Project Management: Foundations and Initiation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Elective%20Courses/Project%20Management/Project%20Management%3A%20Foundations%20and%20Initiation)
 
-- I have completed a Peer-reviwed Project that worth 30% of my grade.
-- The final exam is about initiating an Engineering Project from my choice, where I can apply knowledge and skills I learend in this course.
+- I have completed a Peer-reviewed Project that worth 30% of my grade.
+- The final exam is about initiating an Engineering Project from my choice, where I can apply knowledge and skills I learned in this course.
 - The project is located in the below table, which contains the following sections
-   - **Project Chartetr**, whcih is a statement of the scope, objectives, and participants.
+   - **Project Charter**, which is a statement of the scope, objectives, and participants.
    - **Power Interest Grid**, which is representing stakeholders analysis.
    - **Stakeholder Register**, which is a document that describes who is affected by the project, and their effect and impact on the project.
-   - **Resource Requirements**, which is representing an intial resources plan for the project.
+   - **Resource Requirements**, which is representing an initial resources plan for the project.
 
 <br>
 
@@ -500,8 +500,8 @@ I have completed a multiple choice exam worth 25% of my grade.
 
 #### [(2) Project Planning and Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution)
 
-- I have completed a Peer-reviwed Project that worth 30% of my grade.
-- The final exam is about Planning and Executing the initiated project,  where I can apply knowledge and skills I learend in this course.
+- I have completed a Peer-reviewed Project that worth 30% of my grade.
+- The final exam is about Planning and Executing the initiated project,  where I can apply knowledge and skills I learned in this course.
 - The project is located in the below table, which contains the following documents
    - **Project Cost Estimation**
    - **Project Post-Mortem**
@@ -512,9 +512,9 @@ I have completed a multiple choice exam worth 25% of my grade.
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Project Planning & Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Planning%20%26%20Execution-Final%20Project-.pdf)       |     PDF      |       which is a final version and combination of all documents listed above that is being delievered as a final project.     |
+| [Project Planning & Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Planning%20%26%20Execution-Final%20Project-.pdf)       |     PDF      |       which is a final version and combination of all documents listed above that is being delivered as a final project.     |
 | [Project Post-Mortem](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project_Post-Mortem.pdf)       |     PDF      |       which is a document that shows the process used to identify the causes of a project failure ( and how to prevent them in the future     |
-| [Project Cost Estimation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Cost%20Estimation.pdf)       |     PDF      |       whcih is the cost estimated as a Budget at Completion (BAC).     |
+| [Project Cost Estimation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Cost%20Estimation.pdf)       |     PDF      |       which is the cost estimated as a Budget at Completion (BAC).     |
 | [Risk Register](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Risk%20Registor%20%26%20Register.pdf)       |     PDF      |       which is a document used as a risk management tool.     |
 
 
