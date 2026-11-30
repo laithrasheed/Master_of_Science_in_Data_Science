@@ -76,7 +76,7 @@
 
 - Programming Assignments 
 
-### Week 5 |   Boostrapping
+### Week 5 |   Bootstrapping
 
 
 #### Learning Objectives
