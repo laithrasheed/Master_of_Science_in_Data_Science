@@ -55,7 +55,7 @@
 
 - Quiz Assessments, and Programming Assignment
 
-### Week 4 |  Continous Random Variables
+### Week 4 |  Continuous Random Variables
 
 
 #### Learning Objectives
