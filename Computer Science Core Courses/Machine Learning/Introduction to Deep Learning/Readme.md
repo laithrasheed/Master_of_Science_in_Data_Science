@@ -68,11 +68,11 @@
 
 #### Programming Assignment
 
-- Below table describes the **CNN** project delivered as a peer reviewed- assignemnt for this module
+- Below table describes the **CNN** project delivered as a peer reviewed- assignment for this module
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Cancer Detection using CNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/cancer-detection-cnn.ipynb)       |     ipynb      |        The project is about applying Convolutional Neural Networks (CNN) to a real dataset. I found an interesting dataset on Kaggle wcih is [Histopathologic Cancer Detection](https://www.kaggle.com/competitions/histopathologic-cancer-detection)    |
+| [Cancer Detection using CNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/cancer-detection-cnn.ipynb)       |     ipynb      |        The project is about applying Convolutional Neural Networks (CNN) to a real dataset. I found an interesting dataset on Kaggle which is [Histopathologic Cancer Detection](https://www.kaggle.com/competitions/histopathologic-cancer-detection)    |
 
 ### Week 4 | Deep Learning on Sequential Data
 
@@ -85,11 +85,11 @@
 
 #### Programming Assignment
 
-- Below table describes the **RNN** project delivered as a peer reviewed- assignemnt for this module
+- Below table describes the **RNN** project delivered as a peer reviewed- assignment for this module
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Natural Language Processing using RNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/nlp-with-disaster-tweets.ipynb)       |     ipynb      |        The project is about applying Recurrent Neural Networks (RNN) to a real dataset. I found an interesting dataset on Kaggle wcih is [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/overview)    |
+| [Natural Language Processing using RNN](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/nlp-with-disaster-tweets.ipynb)       |     ipynb      |        The project is about applying Recurrent Neural Networks (RNN) to a real dataset. I found an interesting dataset on Kaggle which is [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started/overview)    |
  
 ### Week 5 | Unsupervised Approaches in Deep Learning
 
@@ -103,11 +103,11 @@
 
 #### Programming Assignment
 
-- Below table describes the **GANs** project delivered as a peer reviewed- assignemnt for this module
+- Below table describes the **GANs** project delivered as a peer reviewed- assignment for this module
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Computer Vision using GANs](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA_5511_Module_5_GANs_Mini_Project.ipynb)       |     ipynb      |        The project is about applying Generative Adversarial Networks (GANs) to a real dataset. I found an interesting dataset on Kaggle wcih is [I’m Something of a Painter Myself](https://www.kaggle.com/competitions/gan-getting-started). Such that, I have trained a GANs model that transform true image into a style of oil painting     |
+| [Computer Vision using GANs](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA_5511_Module_5_GANs_Mini_Project.ipynb)       |     ipynb      |        The project is about applying Generative Adversarial Networks (GANs) to a real dataset. I found an interesting dataset on Kaggle which is [I’m Something of a Painter Myself](https://www.kaggle.com/competitions/gan-getting-started). Such that, I have trained a GANs model that transform true image into a style of oil painting     |
 
 ### Week 6 |  Final Exam
 
@@ -117,7 +117,7 @@
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Vehicle Type Recognition Using Different Deep Learning Models](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA-5511-Final-Project.ipynb)       |     ipynb      |       The goal is to train a model that classify the vehicles to the correct classification. I have trained six different Deep Learning appraoches and conducted a comparision between them based on the evaluation metrics for a Classification task. I have used Algorithms like CNN, and other Pre-trained Models like MobileNetV2     | 
+| [Vehicle Type Recognition Using Different Deep Learning Models](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Deep%20Learning/DTSA-5511-Final-Project.ipynb)       |     ipynb      |       The goal is to train a model that classify the vehicles to the correct classification. I have trained six different Deep Learning approaches and conducted a comparison between them based on the evaluation metrics for a Classification task. I have used Algorithms like CNN, and other Pre-trained Models like MobileNetV2     | 
 
 
 ## References
