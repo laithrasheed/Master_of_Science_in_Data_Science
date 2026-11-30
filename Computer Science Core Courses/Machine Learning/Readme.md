@@ -10,25 +10,25 @@ The Machine Learning specialization covers Supervised Learning, Unsupervised Lea
 
 - I have completed a peer reviewed final project worth 33% of my grade.
 - The final project is about applying a Supervised ML Algorithm to a real dataset. I have selected the [Cement Manufacturing Dataset](https://www.kaggle.com/datasets/vinayakshanawad/cement-manufacturing-concrete-dataset?datasetId=1459683) that is hosted on Kaggle, where the goal is to predict the compressive strenght of a concrete mixture based on the provided features of the dataset.
-- In the below table you can find the Recorded Presenation, Jupyter Notebook, and Slides as a PDF file. 
+- In the below table you can find the Recorded Presentation, Jupyter Notebook, and Slides as a PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
 | [Concrete Compressive Strength Prediction - Recorded Presentation](https://youtu.be/uYMXUWMUHZ0)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
-| [Concrete Compressive Strength Prediction - Presentations Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning/DTSA_5509_Supervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
+| [Concrete Compressive Strength Prediction - Presentation Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning/DTSA_5509_Supervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
 | [Concrete Compressive Strength Prediction - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Introduction%20to%20Machine%20Learning%20-%20Supervised%20Learning/DTSA_5509_Supervised_Learning_Final_Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows EDA and ML process in Python for the Cement Manufacturing Dataset   | 
 
 ### [(2) Unsupervised Algorithms in Machine Learning](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning)
 
 - I have completed a peer reviewed final project worth 30% of my grade.
-- The final project is about applying an Unsupervised ML Algorithm to a real dataset. I have selected the [Mall Customer Segmentation Dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python?datasetId=42674) that is hosted on Kaggle, where the goal is to get insights about the Mall's customers. Thus, I selected Clustering technique using KNN Algorithm (K-Nearest-Neighbor). Insights and Foundings are presented in the Recorded Presenation alongside with the Jupyter Notebook of the project in the Cluster Analysis section.
--  In the below table you can find the Recorded Presenation, Jupyter Notebook, and Slides as a PDF file. 
+- The final project is about applying an Unsupervised ML Algorithm to a real dataset. I have selected the [Mall Customer Segmentation Dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python?datasetId=42674) that is hosted on Kaggle, where the goal is to get insights about the Mall's customers. Thus, I selected Clustering technique using K-means Algorithm. Insights and Findings are presented in the Recorded Presentation alongside with the Jupyter Notebook of the project in the Cluster Analysis section.
+-  In the below table you can find the Recorded Presentation, Jupyter Notebook, and Slides as a PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Mall Customers Clustering Using KNN - Recorded Presentation](https://youtu.be/vVbfagrUa5E)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
-| [[Mall Customers Clustering Using KNN - Presentations Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA_5510_Unsupervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
-| [Mall Customers Clustering Using KNN  - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA%205510%20Unsupervised%20Algorithms%20in%20Machine%20Learning%20Final%20Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows Inisghts and Findings using KNN Clustering Analysis for the Mall Customers Dataset    | 
+| [Mall Customers Clustering Using K-means - Recorded Presentation](https://youtu.be/vVbfagrUa5E)       |     MP4      |        A video recording where I present to the audience about my project results and conclusions    |
+| [Mall Customers Clustering Using K-means - Presentation Slides ](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA_5510_Unsupervised_Learning_Final_Project_Presentation.pdf)       |     PDF      |     The PDF file is showing  the slides presented in the video recording    |
+| [Mall Customers Clustering Using K-means  - Jupyter Notebook](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Machine%20Learning/Unsupervised%20Algorithms%20in%20Machine%20Learning/DTSA%205510%20Unsupervised%20Algorithms%20in%20Machine%20Learning%20Final%20Project.ipynb)       |     ipynb      |       The Jupyter Notebook shows Insights and Findings using K-means Clustering Analysis for the Mall Customers Dataset    | 
 
 
 
