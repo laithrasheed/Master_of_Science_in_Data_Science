@@ -4,7 +4,7 @@
 
 ## Brief Description
 
-- In this course I haved developed introductory skills needed to manage traditional engineering projects, along with tools needed to engage stakeholders and build diverse teams.
+- In this course I have developed introductory skills needed to manage traditional engineering projects, along with tools needed to engage stakeholders and build diverse teams.
 
 ## Prior knowledge needed: 
 
@@ -61,13 +61,13 @@
 
 ### Week 6 |  Final Project
 
-- I have completed a Peer-reviwed Project that worth 30% of my grade.
-- The final exam is about initiating an Engineering Project from my choice, where I can apply knowledge and skills I learend in this course.
+- I have completed a Peer-reviewed Project that worth 30% of my grade.
+- The final exam is about initiating an Engineering Project from my choice, where I can apply knowledge and skills I learned in this course.
 - The project is located in the below table, which contains the following sections
-   - **Project Chartetr**, whcih is a statement of the scope, objectives, and participants.
+   - **Project Charter**, which is a statement of the scope, objectives, and participants.
    - **Power Interest Grid**, which is representing stakeholders analysis.
    - **Stakeholder Register**, which is a document that describes who is affected by the project, and their effect and impact on the project.
-   - **Resource Requirements**, which is representing an intial resources plan for the project.
+   - **Resource Requirements**, which is representing an initial resources plan for the project.
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
