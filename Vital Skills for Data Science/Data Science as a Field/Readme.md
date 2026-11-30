@@ -59,7 +59,7 @@ This week you will learn about the importance of reproducibility and how to achi
 
 #### Programming Assignment
 
-- Peer Review: Applying what have been covered in this modeule about NYPD Shooting Incidents
+- Peer Review: Applying what have been covered in this module about NYPD Shooting Incidents
 
 ### Week 4 | Communicating Your Results
 
@@ -77,8 +77,8 @@ This week you will learn about important ways of communicating your results. We 
 ### Week 5 |  Final Exam
 
 - I have completed a peer reviewed project worth 20% of my grade.
-- The final exam is about an introduction to the Data Science in general. At that level I do not have the full skills to implelemnt a full Data Science project. Such that this project is for preparing me for coming projects in the MSDS degree and be familier on using R especially in RStudio.
-- The final exam is about applying step by step the covered proceduere of how to implement a reproducable project using COVID-19 dataset. In addition to that, I was required to apply what I have learned on other dataset which it was NYPD Shooting Incidents Dataset
+- The final exam is about an introduction to the Data Science in general. At that level I do not have the full skills to implement a full Data Science project. Such that this project is for preparing me for coming projects in the MSDS degree and be familiar on using R especially in RStudio.
+- The final exam is about applying step by step the covered procedure of how to implement a reproducible project using COVID-19 dataset. In addition to that, I was required to apply what I have learned on other dataset which it was NYPD Shooting Incidents Dataset
 
 - In the below table you can find the files of both projects NYPD and COVID-19. 
 
