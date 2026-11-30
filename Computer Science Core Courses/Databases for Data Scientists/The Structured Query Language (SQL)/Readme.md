@@ -117,11 +117,11 @@ Some more advanced SQL capabilities.
 
 - I have completed a peer reviewed  project worth 50% of my grade.
 - The project is about designing a Relational Model from scratch. I selected the **Amman Bus Rapid Transit** as a case study.  
-- In the below table you can find the recorded presenation and the relational model PDF file. 
+- In the below table you can find the recorded presentation and the relational model PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [SQL Queries - Northwinds RDBM](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Databases%20for%20Data%20Scientists/The%20Structured%20Query%20Language%20(SQL)/SQL%20Final%20Project.pdf)       |     PDF      |       The PDF file shows 3 Analytical Questions I have created from my own where I need to reflect what I have learned during the course    |
+| [SQL Queries - Northwind RDBM](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Computer%20Science%20Core%20Courses/Databases%20for%20Data%20Scientists/The%20Structured%20Query%20Language%20(SQL)/SQL%20Final%20Project.pdf)       |     PDF      |       The PDF file shows 3 Analytical Questions I have created from my own where I need to reflect what I have learned during the course    |
 
 
 
