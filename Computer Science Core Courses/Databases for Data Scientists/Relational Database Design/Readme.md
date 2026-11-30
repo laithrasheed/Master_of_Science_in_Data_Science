@@ -79,7 +79,7 @@ A summary of the knowledge we learned in this course, starting from an Entity Re
 #### Learning Objectives
 
 - Be able to follow through the case study and understand every step
-- Be able to build an individal-interested project based on the same process
+- Be able to build an individual-interested project based on the same process
 - Be able to review the work of others and provide comments
 
 #### Programming Assignment
@@ -90,7 +90,7 @@ A summary of the knowledge we learned in this course, starting from an Entity Re
 
 - I have completed a peer reviewed project worth 20% of my grade.
 - The project is about designing a Relational Model from scratch. I selected the **Amman Bus Rapid Transit** as a case study.  
-- In the below table you can find the recorded presenation and the relational model PDF file. 
+- In the below table you can find the recorded presentation and the relational model PDF file. 
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
