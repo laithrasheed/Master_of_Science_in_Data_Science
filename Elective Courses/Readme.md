@@ -2,7 +2,7 @@
 
 # Elective Courses
 
-**Elective Courses consist of three specializations. Which are: Data Science Methods for Quality Improvements, Statistical Learning for Data Scienc, and Project Management**
+**Elective Courses consist of three specializations. Which are: Data Science Methods for Quality Improvements, Statistical Learning for Data Science, and Project Management**
 
 
 ## [Data Science Methods for Quality Improvements](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Elective%20Courses/Data%20Science%20Methods%20for%20Quality%20Improvements)
@@ -52,13 +52,13 @@ I have completed a multiple choice exam worth 25% of my grade.
 
 ### [(1) Project Management: Foundations and Initiation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Elective%20Courses/Project%20Management/Project%20Management%3A%20Foundations%20and%20Initiation)
 
-- I have completed a Peer-reviwed Project that worth 30% of my grade.
-- The final exam is about initiating an Engineering Project from my choice, where I can apply knowledge and skills I learend in this course.
+- I have completed a Peer-reviewed Project that worth 30% of my grade.
+- The final exam is about initiating an Engineering Project from my choice, where I can apply knowledge and skills I learned in this course.
 - The project is located in the below table, which contains the following sections
-   - **Project Chartetr**, whcih is a statement of the scope, objectives, and participants.
+   - **Project Charter**, which is a statement of the scope, objectives, and participants.
    - **Power Interest Grid**, which is representing stakeholders analysis.
    - **Stakeholder Register**, which is a document that describes who is affected by the project, and their effect and impact on the project.
-   - **Resource Requirements**, which is representing an intial resources plan for the project.
+   - **Resource Requirements**, which is representing an initial resources plan for the project.
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
@@ -67,8 +67,8 @@ I have completed a multiple choice exam worth 25% of my grade.
 
 ### [(2) Project Planning and Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/tree/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution)
 
-- I have completed a Peer-reviwed Project that worth 30% of my grade.
-- The final exam is about Planning and Executing the initiated project,  where I can apply knowledge and skills I learend in this course.
+- I have completed a Peer-reviewed Project that worth 30% of my grade.
+- The final exam is about Planning and Executing the initiated project,  where I can apply knowledge and skills I learned in this course.
 - The project is located in the below table, which contains the following documents
    - **Project Cost Estimation**
    - **Project Post-Mortem**
@@ -77,9 +77,9 @@ I have completed a multiple choice exam worth 25% of my grade.
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Project Planning & Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Planning%20%26%20Execution-Final%20Project-.pdf)       |     PDF      |       which is a final version and combination of all documents listed above that is being delievered as a final project.     |
+| [Project Planning & Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Planning%20%26%20Execution-Final%20Project-.pdf)       |     PDF      |       which is a final version and combination of all documents listed above that is being delivered as a final project.     |
 | [Project Post-Mortem](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project_Post-Mortem.pdf)       |     PDF      |       which is a document that shows the process used to identify the causes of a project failure ( and how to prevent them in the future     |
-| [Project Cost Estimation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Cost%20Estimation.pdf)       |     PDF      |       whcih is the cost estimated as a Budget at Completion (BAC).     |
+| [Project Cost Estimation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Cost%20Estimation.pdf)       |     PDF      |       which is the cost estimated as a Budget at Completion (BAC).     |
 | [Risk Register](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Risk%20Registor%20%26%20Register.pdf)       |     PDF      |       which is a document used as a risk management tool.     |
 
 
