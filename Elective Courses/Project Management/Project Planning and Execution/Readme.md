@@ -57,8 +57,8 @@
 
 ### Week 5 |  Final Project
 
-- I have completed a Peer-reviwed Project that worth 30% of my grade.
-- The final exam is about Planning and Executing the initiated project,  where I can apply knowledge and skills I learend in this course.
+- I have completed a Peer-reviewed Project that worth 30% of my grade.
+- The final exam is about Planning and Executing the initiated project,  where I can apply knowledge and skills I learned in this course.
 - The project is located in the below table, which contains the following documents
    - **Project Cost Estimation**
    - **Project Post-Mortem**
@@ -67,9 +67,9 @@
 
 | Document | Type | Description |
 |:------------:|:--------------:|:-------------:|
-| [Project Planning & Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Planning%20%26%20Execution-Final%20Project-.pdf)       |     PDF      |       which is a final version and combination of all documents listed above that is being delievered as a final project.     |
+| [Project Planning & Execution](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Planning%20%26%20Execution-Final%20Project-.pdf)       |     PDF      |       which is a final version and combination of all documents listed above that is being delivered as a final project.     |
 | [Project Post-Mortem](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project_Post-Mortem.pdf)       |     PDF      |       which is a document that shows the process used to identify the causes of a project failure ( and how to prevent them in the future     |
-| [Project Cost Estimation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Cost%20Estimation.pdf)       |     PDF      |       whcih is the cost estimated as a Budget at Completion (BAC).     |
+| [Project Cost Estimation](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Project%20Cost%20Estimation.pdf)       |     PDF      |       which is the cost estimated as a Budget at Completion (BAC).     |
 | [Risk Register](https://github.com/laithrasheed/Master_of_Science_in_Data_Science/blob/main/Elective%20Courses/Project%20Management/Project%20Planning%20and%20Execution/Risk%20Registor%20%26%20Register.pdf)       |     PDF      |       which is a document used as a risk management tool.     |
 
 
