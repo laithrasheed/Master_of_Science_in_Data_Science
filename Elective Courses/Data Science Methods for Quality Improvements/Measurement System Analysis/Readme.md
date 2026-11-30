@@ -124,7 +124,7 @@
 - Describe the procedures for Measurement System Analysis of Discrete Gauges
 - Assess Concordance for Two Appraisers, Two Categories
 - Analyze appraisers for Internal Consistency
-- Assess Concordance for Two Appraisers, More than Two Categori
+- Assess Concordance for Two Appraisers, More than Two Categories
 - Perform a Post Hoc Analysis for Two Appraisers, More than Two Categories
 - Analyze Internal Consistency for Two Appraisers, More than Two Categories
 - Test for Significance of Kappa with Two Appraisers, More than Two Categories
