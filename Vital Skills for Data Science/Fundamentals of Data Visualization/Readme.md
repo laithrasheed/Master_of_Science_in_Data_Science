@@ -77,7 +77,7 @@ In this module, you will learn how to assess the effectiveness of your visualiza
 ### Week 4 |  Final Exam
 
 - I have completed a peer reviewed project worth 40% of my grade.
-- The project is inteneded to reflect fundamental skill I learned during the course, I used **Tableau-Public** to visualize my **EDA** results using the **World Happiness Score 2016 Dataset**. The main reason I chose Tableau over **Alter library in python** is that I can present my story more effectively using Tableau 
+- The project is intended to reflect fundamental skill I learned during the course, I used **Tableau-Public** to visualize my **EDA** results using the **World Happiness Score 2016 Dataset**. The main reason I chose Tableau over **Alter library in python** is that I can present my story more effectively using Tableau 
 - In the below table you can find the PDF file . 
 
 | Document | Type | Description |
