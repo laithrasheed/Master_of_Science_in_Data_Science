@@ -7,7 +7,7 @@
 
 ## Prior knowledge needed: 
 
-##### [Probability Theory - Foundation to Data Sciecne](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Data%20Science%20Foundations/Statistical%20Inference/Probability%20Theory%20-%20Foundation%20to%20Data%20Science) and [Statistical Inference for Estimation in Data Science](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Data%20Science%20Foundations/Statistical%20Inference/Statistical%20Inference%20for%20Estimation%20in%20Data%20Science)
+##### [Probability Theory - Foundation to Data Science](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Data%20Science%20Foundations/Statistical%20Inference/Probability%20Theory%20-%20Foundation%20to%20Data%20Science) and [Statistical Inference for Estimation in Data Science](https://github.com/laithrasheed/MSDS_Program_Private/tree/main/Data%20Science%20Foundations/Statistical%20Inference/Statistical%20Inference%20for%20Estimation%20in%20Data%20Science)
 
 ## Learning Outcomes
 
